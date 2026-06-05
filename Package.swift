@@ -17,18 +17,11 @@ let package = Package(
             name: "WordCounter",
             dependencies: [
                 .product(name: "ArgumentParser", package: "swift-argument-parser"),
-            ],
-            swiftSettings: [
-                .swiftLanguageMode(.v6),
-                .enableExperimentalFeature("StrictConcurrency"),
             ]
         ),
         .testTarget(
             name: "WordCounterTests",
-            dependencies: ["WordCounter"],
-            swiftSettings: [
-                .swiftLanguageMode(.v6),
-            ]
+            dependencies: ["WordCounter"]
         ),
     ],
     swiftLanguageModes: [.v6]

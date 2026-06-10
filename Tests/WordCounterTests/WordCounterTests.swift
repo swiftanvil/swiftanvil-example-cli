@@ -4,7 +4,6 @@ import Testing
 
 @Suite("TextStats")
 struct TextStatsTests {
-
     @Test("counts words correctly")
     func wordCount() {
         let stats = TextStats(text: "Hello world from SwiftAnvil")
